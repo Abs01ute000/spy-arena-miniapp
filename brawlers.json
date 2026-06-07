@@ -1,0 +1,730 @@
+[
+  {
+    "name": "Shelly",
+    "rarity": "STARTING",
+    "role": "Damage Dealer",
+    "tags": "starter, shotgun, close range",
+    "custom": false
+  },
+  {
+    "name": "Colt",
+    "rarity": "RARE",
+    "role": "Damage Dealer",
+    "tags": "long range, burst",
+    "custom": false
+  },
+  {
+    "name": "Bull",
+    "rarity": "RARE",
+    "role": "Tank",
+    "tags": "shotgun, close range",
+    "custom": false
+  },
+  {
+    "name": "Brock",
+    "rarity": "RARE",
+    "role": "Marksman",
+    "tags": "rockets, long range",
+    "custom": false
+  },
+  {
+    "name": "Barley",
+    "rarity": "RARE",
+    "role": "Artillery",
+    "tags": "thrower, control",
+    "custom": false
+  },
+  {
+    "name": "Nita",
+    "rarity": "RARE",
+    "role": "Damage Dealer",
+    "tags": "bear, mid range",
+    "custom": false
+  },
+  {
+    "name": "El Primo",
+    "rarity": "RARE",
+    "role": "Tank",
+    "tags": "melee, jump",
+    "custom": false
+  },
+  {
+    "name": "Poco",
+    "rarity": "RARE",
+    "role": "Support",
+    "tags": "heal, area",
+    "custom": false
+  },
+  {
+    "name": "Rosa",
+    "rarity": "RARE",
+    "role": "Tank",
+    "tags": "shield, bush",
+    "custom": false
+  },
+  {
+    "name": "Rico",
+    "rarity": "SUPER_RARE",
+    "role": "Damage Dealer",
+    "tags": "bounce, long range",
+    "custom": false
+  },
+  {
+    "name": "Jessie",
+    "rarity": "SUPER_RARE",
+    "role": "Controller",
+    "tags": "turret, chain",
+    "custom": false
+  },
+  {
+    "name": "Dynamike",
+    "rarity": "SUPER_RARE",
+    "role": "Artillery",
+    "tags": "thrower, explosives",
+    "custom": false
+  },
+  {
+    "name": "Darryl",
+    "rarity": "SUPER_RARE",
+    "role": "Tank",
+    "tags": "roll, shotgun",
+    "custom": false
+  },
+  {
+    "name": "Penny",
+    "rarity": "SUPER_RARE",
+    "role": "Controller",
+    "tags": "cannon, splash",
+    "custom": false
+  },
+  {
+    "name": "Tick",
+    "rarity": "SUPER_RARE",
+    "role": "Artillery",
+    "tags": "mines, control",
+    "custom": false
+  },
+  {
+    "name": "Carl",
+    "rarity": "SUPER_RARE",
+    "role": "Damage Dealer",
+    "tags": "pickaxe, boomerang",
+    "custom": false
+  },
+  {
+    "name": "8-Bit",
+    "rarity": "SUPER_RARE",
+    "role": "Damage Dealer",
+    "tags": "slow, damage booster",
+    "custom": false
+  },
+  {
+    "name": "Jacky",
+    "rarity": "SUPER_RARE",
+    "role": "Tank",
+    "tags": "area, close range",
+    "custom": false
+  },
+  {
+    "name": "Gus",
+    "rarity": "SUPER_RARE",
+    "role": "Support",
+    "tags": "shield, ghosts",
+    "custom": false
+  },
+  {
+    "name": "Bo",
+    "rarity": "EPIC",
+    "role": "Controller",
+    "tags": "mines, vision",
+    "custom": false
+  },
+  {
+    "name": "Piper",
+    "rarity": "EPIC",
+    "role": "Marksman",
+    "tags": "sniper, long range",
+    "custom": false
+  },
+  {
+    "name": "Pam",
+    "rarity": "EPIC",
+    "role": "Support",
+    "tags": "heal station, sustain",
+    "custom": false
+  },
+  {
+    "name": "Frank",
+    "rarity": "EPIC",
+    "role": "Tank",
+    "tags": "stun, heavy",
+    "custom": false
+  },
+  {
+    "name": "Bibi",
+    "rarity": "EPIC",
+    "role": "Tank",
+    "tags": "bat, knockback",
+    "custom": false
+  },
+  {
+    "name": "Bea",
+    "rarity": "EPIC",
+    "role": "Marksman",
+    "tags": "charged shot, slow",
+    "custom": false
+  },
+  {
+    "name": "Emz",
+    "rarity": "EPIC",
+    "role": "Controller",
+    "tags": "spray, area",
+    "custom": false
+  },
+  {
+    "name": "Gale",
+    "rarity": "EPIC",
+    "role": "Controller",
+    "tags": "push, slow",
+    "custom": false
+  },
+  {
+    "name": "Nani",
+    "rarity": "EPIC",
+    "role": "Marksman",
+    "tags": "precision, remote",
+    "custom": false
+  },
+  {
+    "name": "Colette",
+    "rarity": "EPIC",
+    "role": "Damage Dealer",
+    "tags": "percentage damage",
+    "custom": false
+  },
+  {
+    "name": "Edgar",
+    "rarity": "EPIC",
+    "role": "Assassin",
+    "tags": "jump, lifesteal",
+    "custom": false
+  },
+  {
+    "name": "Stu",
+    "rarity": "EPIC",
+    "role": "Assassin",
+    "tags": "dash, mobility",
+    "custom": false
+  },
+  {
+    "name": "Belle",
+    "rarity": "EPIC",
+    "role": "Marksman",
+    "tags": "mark, long range",
+    "custom": false
+  },
+  {
+    "name": "Grom",
+    "rarity": "EPIC",
+    "role": "Artillery",
+    "tags": "thrower, split",
+    "custom": false
+  },
+  {
+    "name": "Griff",
+    "rarity": "EPIC",
+    "role": "Damage Dealer",
+    "tags": "coins, burst",
+    "custom": false
+  },
+  {
+    "name": "Ash",
+    "rarity": "EPIC",
+    "role": "Tank",
+    "tags": "rage, pressure",
+    "custom": false
+  },
+  {
+    "name": "Lola",
+    "rarity": "EPIC",
+    "role": "Damage Dealer",
+    "tags": "ego, clone",
+    "custom": false
+  },
+  {
+    "name": "Bonnie",
+    "rarity": "EPIC",
+    "role": "Marksman",
+    "tags": "cannon, dive",
+    "custom": false
+  },
+  {
+    "name": "Sam",
+    "rarity": "EPIC",
+    "role": "Assassin",
+    "tags": "knuckle busters",
+    "custom": false
+  },
+  {
+    "name": "Mandy",
+    "rarity": "EPIC",
+    "role": "Marksman",
+    "tags": "focus, sniper",
+    "custom": false
+  },
+  {
+    "name": "Maisie",
+    "rarity": "EPIC",
+    "role": "Damage Dealer",
+    "tags": "shockwave, mid range",
+    "custom": false
+  },
+  {
+    "name": "Hank",
+    "rarity": "EPIC",
+    "role": "Tank",
+    "tags": "bubble, charge",
+    "custom": false
+  },
+  {
+    "name": "Pearl",
+    "rarity": "EPIC",
+    "role": "Damage Dealer",
+    "tags": "heat, cookies",
+    "custom": false
+  },
+  {
+    "name": "Larry & Lawrie",
+    "rarity": "EPIC",
+    "role": "Artillery",
+    "tags": "duo, thrower",
+    "custom": false
+  },
+  {
+    "name": "Angelo",
+    "rarity": "EPIC",
+    "role": "Marksman",
+    "tags": "charge, water",
+    "custom": false
+  },
+  {
+    "name": "Berry",
+    "rarity": "EPIC",
+    "role": "Support",
+    "tags": "ice cream, heal",
+    "custom": false
+  },
+  {
+    "name": "Shade",
+    "rarity": "EPIC",
+    "role": "Assassin",
+    "tags": "ghost, walls",
+    "custom": false
+  },
+  {
+    "name": "Meeple",
+    "rarity": "EPIC",
+    "role": "Controller",
+    "tags": "board game, control",
+    "custom": false
+  },
+  {
+    "name": "Trunk",
+    "rarity": "EPIC",
+    "role": "Tank",
+    "tags": "tree, area",
+    "custom": false
+  },
+  {
+    "name": "Bolt",
+    "rarity": "EPIC",
+    "role": "Tank",
+    "tags": "speed, race, new",
+    "custom": false
+  },
+  {
+    "name": "Mortis",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "dash, melee",
+    "custom": false
+  },
+  {
+    "name": "Tara",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "gravity, cards",
+    "custom": false
+  },
+  {
+    "name": "Gene",
+    "rarity": "MYTHIC",
+    "role": "Support",
+    "tags": "pull, heal",
+    "custom": false
+  },
+  {
+    "name": "Mr. P",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "porters, range",
+    "custom": false
+  },
+  {
+    "name": "Max",
+    "rarity": "MYTHIC",
+    "role": "Support",
+    "tags": "speed, mobility",
+    "custom": false
+  },
+  {
+    "name": "Sprout",
+    "rarity": "MYTHIC",
+    "role": "Artillery",
+    "tags": "walls, thrower",
+    "custom": false
+  },
+  {
+    "name": "Lou",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "freeze, zone",
+    "custom": false
+  },
+  {
+    "name": "Byron",
+    "rarity": "MYTHIC",
+    "role": "Support",
+    "tags": "heal, poison",
+    "custom": false
+  },
+  {
+    "name": "Ruffs",
+    "rarity": "MYTHIC",
+    "role": "Support",
+    "tags": "buff, bounce",
+    "custom": false
+  },
+  {
+    "name": "Squeak",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "sticky, area",
+    "custom": false
+  },
+  {
+    "name": "Buzz",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "stun, hook",
+    "custom": false
+  },
+  {
+    "name": "Fang",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "kick, chain",
+    "custom": false
+  },
+  {
+    "name": "Eve",
+    "rarity": "MYTHIC",
+    "role": "Damage Dealer",
+    "tags": "hatchlings, water",
+    "custom": false
+  },
+  {
+    "name": "Janet",
+    "rarity": "MYTHIC",
+    "role": "Marksman",
+    "tags": "fly, cone",
+    "custom": false
+  },
+  {
+    "name": "Otis",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "silence, paint",
+    "custom": false
+  },
+  {
+    "name": "Buster",
+    "rarity": "MYTHIC",
+    "role": "Tank",
+    "tags": "shield, cinema",
+    "custom": false
+  },
+  {
+    "name": "Gray",
+    "rarity": "MYTHIC",
+    "role": "Support",
+    "tags": "portal, precision",
+    "custom": false
+  },
+  {
+    "name": "R-T",
+    "rarity": "MYTHIC",
+    "role": "Damage Dealer",
+    "tags": "marks, split",
+    "custom": false
+  },
+  {
+    "name": "Willow",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "mind control, thrower",
+    "custom": false
+  },
+  {
+    "name": "Doug",
+    "rarity": "MYTHIC",
+    "role": "Support",
+    "tags": "revive, hot dog",
+    "custom": false
+  },
+  {
+    "name": "Chuck",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "train, posts",
+    "custom": false
+  },
+  {
+    "name": "Charlie",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "cocoon, yo-yo",
+    "custom": false
+  },
+  {
+    "name": "Mico",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "jump, mobility",
+    "custom": false
+  },
+  {
+    "name": "Melodie",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "notes, dash",
+    "custom": false
+  },
+  {
+    "name": "Lily",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "vanish, close range",
+    "custom": false
+  },
+  {
+    "name": "Clancy",
+    "rarity": "MYTHIC",
+    "role": "Damage Dealer",
+    "tags": "stages, lobster",
+    "custom": false
+  },
+  {
+    "name": "Moe",
+    "rarity": "MYTHIC",
+    "role": "Damage Dealer",
+    "tags": "drill, burst",
+    "custom": false
+  },
+  {
+    "name": "Juju",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "elements, dolls",
+    "custom": false
+  },
+  {
+    "name": "Ollie",
+    "rarity": "MYTHIC",
+    "role": "Tank",
+    "tags": "taunt, pressure",
+    "custom": false
+  },
+  {
+    "name": "Lumi",
+    "rarity": "MYTHIC",
+    "role": "Damage Dealer",
+    "tags": "music, ice",
+    "custom": false
+  },
+  {
+    "name": "Finx",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "time, debuff",
+    "custom": false
+  },
+  {
+    "name": "Jae-Yong",
+    "rarity": "MYTHIC",
+    "role": "Support",
+    "tags": "music, buff",
+    "custom": false
+  },
+  {
+    "name": "Alli",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "swamp, chase",
+    "custom": false
+  },
+  {
+    "name": "Mina",
+    "rarity": "MYTHIC",
+    "role": "Damage Dealer",
+    "tags": "tempo, burst",
+    "custom": false
+  },
+  {
+    "name": "Ziggy",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "zone, pressure",
+    "custom": false
+  },
+  {
+    "name": "Gigi",
+    "rarity": "MYTHIC",
+    "role": "Support",
+    "tags": "assist, tempo",
+    "custom": false
+  },
+  {
+    "name": "Glowy",
+    "rarity": "MYTHIC",
+    "role": "Controller",
+    "tags": "light, area",
+    "custom": false
+  },
+  {
+    "name": "Najia",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "blade, mobility",
+    "custom": false
+  },
+  {
+    "name": "Damian",
+    "rarity": "MYTHIC",
+    "role": "Tank",
+    "tags": "mansion, pressure",
+    "custom": false
+  },
+  {
+    "name": "Starr Nova",
+    "rarity": "MYTHIC",
+    "role": "Assassin",
+    "tags": "cosmic, transformation",
+    "custom": false
+  },
+  {
+    "name": "Spike",
+    "rarity": "LEGENDARY",
+    "role": "Damage Dealer",
+    "tags": "spikes, area",
+    "custom": false
+  },
+  {
+    "name": "Crow",
+    "rarity": "LEGENDARY",
+    "role": "Assassin",
+    "tags": "poison, mobility",
+    "custom": false
+  },
+  {
+    "name": "Leon",
+    "rarity": "LEGENDARY",
+    "role": "Assassin",
+    "tags": "invisible, burst",
+    "custom": false
+  },
+  {
+    "name": "Sandy",
+    "rarity": "LEGENDARY",
+    "role": "Support",
+    "tags": "sandstorm, control",
+    "custom": false
+  },
+  {
+    "name": "Surge",
+    "rarity": "LEGENDARY",
+    "role": "Damage Dealer",
+    "tags": "upgrade, mobility",
+    "custom": false
+  },
+  {
+    "name": "Amber",
+    "rarity": "LEGENDARY",
+    "role": "Controller",
+    "tags": "fire, area",
+    "custom": false
+  },
+  {
+    "name": "Meg",
+    "rarity": "LEGENDARY",
+    "role": "Tank",
+    "tags": "mech, transformation",
+    "custom": false
+  },
+  {
+    "name": "Chester",
+    "rarity": "LEGENDARY",
+    "role": "Damage Dealer",
+    "tags": "random super",
+    "custom": false
+  },
+  {
+    "name": "Cordelius",
+    "rarity": "LEGENDARY",
+    "role": "Assassin",
+    "tags": "shadow realm",
+    "custom": false
+  },
+  {
+    "name": "Kit",
+    "rarity": "LEGENDARY",
+    "role": "Support",
+    "tags": "attach, heal",
+    "custom": false
+  },
+  {
+    "name": "Draco",
+    "rarity": "LEGENDARY",
+    "role": "Tank",
+    "tags": "dragon, sustain",
+    "custom": false
+  },
+  {
+    "name": "Kenji",
+    "rarity": "LEGENDARY",
+    "role": "Assassin",
+    "tags": "slash, dash",
+    "custom": false
+  },
+  {
+    "name": "Pierce",
+    "rarity": "LEGENDARY",
+    "role": "Marksman",
+    "tags": "pierce, precision",
+    "custom": false
+  },
+  {
+    "name": "Kaze",
+    "rarity": "ULTRA_LEGENDARY",
+    "role": "Assassin",
+    "tags": "ultra, mobility",
+    "custom": false
+  },
+  {
+    "name": "Sirius",
+    "rarity": "ULTRA_LEGENDARY",
+    "role": "Controller",
+    "tags": "ultra, cosmic",
+    "custom": false
+  }
+]
